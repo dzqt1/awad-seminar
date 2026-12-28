@@ -9,7 +9,7 @@
 
 1. Clone this repository:
     ```bash
-    git clone <URL_REPO_CUA_NHOM>
+    git clone https://github.com/dzqt1/awad-seminar
     cd turborepo-benchmark
     ```
 
